@@ -4,8 +4,8 @@ I am an Electronics and Communication Engineering graduate specializing exclusiv
 
 ### 🛠️ Technical Arsenal
 * **Hardware Description:** SystemVerilog, Verilog
-* **Verification Methodologies:** UVM, Constrained Randomization, Functional Coverage, SVA
-* **EDA Tools:** Cadence Virtuoso, EDA Playground
+* **Verification Methodologies:** Constrained Randomization, Functional Coverage
+* **EDA Tools:** QuestaSim, Quartus, LINT, Cadence Virtuoso, EDA Playground
 * **Core Competencies:** Digital Logic (FSMs, Microprocessor Architectures), Protocol Verification, Testbench Architecture
 
 ### 🚀 Current Trajectory
