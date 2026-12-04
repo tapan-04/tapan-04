@@ -53,7 +53,7 @@
 </p>
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com?user=tapan-04&theme=dark&background=0d1117&border=30363d&border_radius=10&stroke=21262d&ring=2dd4bf&fire=38bdf8&currStreakNum=38bdf8&sideNums=2dd4bf&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e" alt="Tapan's GitHub Streak" />
+  <img src="https://api-kappa-khaki-28.vercel.app?user=tapan-04&theme=dark&background=0d1117&border=30363d&border_radius=10&stroke=21262d&ring=2dd4bf&fire=38bdf8&currStreakNum=38bdf8&sideNums=2dd4bf&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e" alt="Tapan's GitHub Streak" />
 </p>
 
 <img src="./divider.svg" width="100%" height="3" />
