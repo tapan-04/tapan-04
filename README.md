@@ -1,39 +1,42 @@
 <p align="left">
   <a href="https://github.com/tapan-04">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=2DD4BF&background=00000000&vCenter=true&width=680&lines=Hey%2C+I'm+Tapan+Damisetty+%F0%9F%91%8B;Design+Verification+%26+RTL+Engineering;Verilog+HDL+%E2%80%A2+SystemVerilog+%E2%80%A2+Waveforms;Hunting+Corner-Case+Bugs+Every+Day" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2800&pause=1000&color=2DD4BF&background=00000000&vCenter=true&width=720&lines=Tapan+Damisetty;RTL+Design+%26+Functional+Verification;Verilog+HDL+%E2%80%A2+SystemVerilog+%E2%80%A2+Lint+%E2%80%A2+Synthesis" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/damisettytapan/" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="46" height="46" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:damisettytapan@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" width="46" height="46" alt="Gmail" /></a>&nbsp;
-  <a href="https://github.com/tapan-04" target="_blank"><img src="https://skillicons.dev/icons?i=github" width="46" height="46" alt="GitHub" /></a>
-</p>
-
-<p align="left">
-  <a href="https://edaplayground.com/" target="_blank"><img src="https://img.shields.io/badge/EDA_PLAYGROUND-FF6C37?style=for-the-badge&logo=codepen&logoColor=white" alt="EDA Playground" /></a>
-  <a href="https://www.linkedin.com/in/damisettytapan/" target="_blank"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=tapan-04&label=PROFILE+VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+  <a href="https://www.linkedin.com/in/damisettytapan/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+  <a href="mailto:damisettytapan@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=F87171" alt="Email" /></a>
+  <a href="https://edaplayground.com/" target="_blank"><img src="https://img.shields.io/badge/EDA_Playground-161B22?style=for-the-badge&logo=codepen&logoColor=FB923C" alt="EDA Playground" /></a>
 </p>
 
 <img src="./divider.svg" width="100%" height="3" />
 
-## ⚡ About Me
+## ⚡ Engineering Focus
 
-### Design Verification & Digital RTL | Verilog HDL • SystemVerilog
-
-Building clean digital designs, structured testbenches, and verification repositories here on GitHub—focused on functional correctness, clean linting, synthesis discipline, and waveform-driven debugging.
+Hardware design and functional verification workspace dedicated to **synthesizable RTL**, **self-checking testbench architecture**, **static lint hygiene**, and **waveform-verified sign-off**.
 
 ```systemverilog
-class dv_engineer;
-  string name        = "Tapan Damisetty";
-  string focus       = "Design Verification & RTL";
-  string hdls[$]     = '{"Verilog HDL", "SystemVerilog"};
-  string sim_synth[$]= '{"QuestaSim", "Quartus Prime", "Design Compiler (dc_shell)"};
-  string lint_eda[$] = '{"Synopsys SpyGlass", "Cadence Virtuoso", "EDA Playground"};
-  string workflow[$] = '{"Linux CLI", "draw.io", "Git / GitHub"};
+package dv_workspace_pkg;
 
-  function string motto();
-    return "If it isn't verified on waveforms, it doesn't work.";
-  endfunction
-endclass
+  typedef enum {
+    ARCH_SPEC,      // Block diagrams & timing specs (draw.io)
+    RTL_DESIGN,     // Synthesizable Verilog / SystemVerilog
+    LINT_CHECK,     // Static RTL sign-off (Synopsys SpyGlass)
+    SIM_VERIFY,     // Waveform & self-checking debug (QuestaSim / EDA Playground)
+    SYNTHESIS       // Gate-level mapping (Quartus Prime / dc_shell)
+  } flow_stage_e;
+
+  typedef struct {
+    string hdls;
+    string eda_flow;
+    string env;
+  } stack_t;
+
+  localparam stack_t WORKSPACE = '{
+    hdls     : "Verilog HDL | SystemVerilog",
+    eda_flow : "QuestaSim | SpyGlass | Design Compiler | Quartus Prime | Virtuoso",
+    env      : "Linux CLI | draw.io | Git"
+  };
+
+endpackage
