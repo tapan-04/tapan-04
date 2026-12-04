@@ -12,31 +12,56 @@
 
 <img src="./divider.svg" width="100%" height="3" />
 
-## ⚡ Engineering Focus
+## Technologies
 
-Hardware design and functional verification workspace dedicated to **synthesizable RTL**, **self-checking testbench architecture**, **static lint hygiene**, and **waveform-verified sign-off**.
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <strong>HDLs & Verification</strong><br/><br/>
+      <img src="./icons/verilog.svg" width="52" height="52" title="Verilog HDL" alt="Verilog HDL" />&nbsp;
+      <img src="./icons/systemverilog.svg" width="52" height="52" title="SystemVerilog" alt="SystemVerilog" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>Simulation & Synthesis</strong><br/><br/>
+      <img src="./icons/questasim.svg" width="52" height="52" title="Siemens QuestaSim" alt="QuestaSim" />&nbsp;
+      <img src="./icons/quartus.svg" width="52" height="52" title="Intel Quartus Prime" alt="Quartus Prime" />&nbsp;
+      <img src="./icons/dc_shell.svg" width="52" height="52" title="Synopsys Design Compiler (dc_shell)" alt="Design Compiler" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Lint, Circuit & Cloud EDA</strong><br/><br/>
+      <img src="./icons/spyglass.svg" width="52" height="52" title="Synopsys SpyGlass (Lint)" alt="SpyGlass Lint" />&nbsp;
+      <img src="./icons/virtuoso.svg" width="52" height="52" title="Cadence Virtuoso" alt="Cadence Virtuoso" />&nbsp;
+      <img src="./icons/edaplayground.svg" width="52" height="52" title="EDA Playground" alt="EDA Playground" />
+    </td>
+    <td width="50%" valign="top">
+      <strong>Environment & Diagramming</strong><br/><br/>
+      <img src="https://skillicons.dev/icons?i=linux,bash,git,github&theme=dark" height="52" alt="Linux, Bash, Git, GitHub" />&nbsp;
+      <img src="./icons/drawio.svg" width="52" height="52" title="draw.io" alt="draw.io" />
+    </td>
+  </tr>
+</table>
 
-```systemverilog
-package dv_workspace_pkg;
+<img src="./divider.svg" width="100%" height="3" />
 
-  typedef enum {
-    ARCH_SPEC,      // Block diagrams & timing specs (draw.io)
-    RTL_DESIGN,     // Synthesizable Verilog / SystemVerilog
-    LINT_CHECK,     // Static RTL sign-off (Synopsys SpyGlass)
-    SIM_VERIFY,     // Waveform & self-checking debug (QuestaSim / EDA Playground)
-    SYNTHESIS       // Gate-level mapping (Quartus Prime / dc_shell)
-  } flow_stage_e;
+## GitHub Stats & Language Breakdown
 
-  typedef struct {
-    string hdls;
-    string eda_flow;
-    string env;
-  } stack_t;
+<p align="left">
+  <img height="175" src="https://github-readme-stats-mocha-eta-57.vercel.app/api?username=tapan-04&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&bg_color=0d1117&border_color=30363d&title_color=38bdf8&text_color=e6edf3&icon_color=2dd4bf&border_radius=10" alt="Tapan's GitHub Stats" />
+  <img height="175" src="https://github-readme-stats-mocha-eta-57.vercel.app/api/top-langs/?username=tapan-04&layout=compact&langs_count=8&bg_color=0d1117&border_color=30363d&title_color=38bdf8&text_color=e6edf3&border_radius=10" alt="Most Used Languages" />
+</p>
 
-  localparam stack_t WORKSPACE = '{
-    hdls     : "Verilog HDL | SystemVerilog",
-    eda_flow : "QuestaSim | SpyGlass | Design Compiler | Quartus Prime | Virtuoso",
-    env      : "Linux CLI | draw.io | Git"
-  };
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=tapan-04&theme=dark&background=0d1117&border=30363d&border_radius=10&stroke=21262d&ring=2dd4bf&fire=38bdf8&currStreakNum=38bdf8&sideNums=2dd4bf&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e" alt="Tapan's GitHub Streak" />
+</p>
 
-endpackage
+<img src="./divider.svg" width="100%" height="3" />
+
+## Contribution Activity
+
+<p align="left">
+  <a href="https://github.com/tapan-04">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=tapan-04&bg_color=0d1117&color=e6edf3&line=2dd4bf&point=38bdf8&area=true&area_color=0ea5e9&hide_border=false&radius=10" width="100%" alt="Activity Graph" />
+  </a>
+</p>
