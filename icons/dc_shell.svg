@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#241c38"/><stop offset="100%" stop-color="#0d1117"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#bg)" stroke="#a78bfa" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M12 20 H21 M12 31 H21 M42 25.5 H52" stroke="#a78bfa" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M21 15 H31 A10.5 10.5 0 0 1 31 36 H21 Z" fill="none" stroke="#c4b5fd" stroke-width="2.6" stroke-linejoin="round"/>
+  <text x="32" y="53" text-anchor="middle" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.4">DC SHELL</text>
+</svg>

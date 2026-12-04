@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#332512"/><stop offset="100%" stop-color="#0d1117"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#bg)" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M32 21 V26 M20 26 H44 M20 26 V30 M44 26 V30" stroke="#fcd34d" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="24" y="12" width="16" height="9" rx="2.5" fill="#f59e0b"/>
+  <rect x="12" y="30" width="16" height="9" rx="2.5" fill="#fbbf24"/>
+  <rect x="36" y="30" width="16" height="9" rx="2.5" fill="#fbbf24"/>
+  <text x="32" y="53" text-anchor="middle" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.3">draw.io</text>
+</svg>

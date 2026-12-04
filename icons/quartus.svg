@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#17243b"/><stop offset="100%" stop-color="#0d1117"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#bg)" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1.5"/>
+  <rect x="19" y="13" width="11" height="11" rx="2.5" fill="#60a5fa"/>
+  <rect x="34" y="13" width="11" height="11" rx="2.5" fill="#38bdf8" fill-opacity="0.65"/>
+  <rect x="19" y="27" width="11" height="11" rx="2.5" fill="#38bdf8" fill-opacity="0.65"/>
+  <rect x="34" y="27" width="11" height="11" rx="2.5" fill="#60a5fa"/>
+  <text x="32" y="53" text-anchor="middle" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="9" font-weight="700" letter-spacing="0.4">QUARTUS</text>
+</svg>

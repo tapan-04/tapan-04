@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#132a2c"/><stop offset="100%" stop-color="#0d1117"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#bg)" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M12 22 H20 L23 16 H35 L38 22 H52" fill="none" stroke="#2dd4bf" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12 34 H26 L29 28 H43 L46 34 H52" fill="none" stroke="#5eead4" stroke-opacity="0.85" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="32" y="52" text-anchor="middle" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.5">QUESTA</text>
+</svg>

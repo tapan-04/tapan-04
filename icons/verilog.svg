@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1b2434"/><stop offset="100%" stop-color="#0d1117"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#bg)" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M11 31 H17 V18 H27 V34 H37 V18 H47 V31 H53" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="32" y="52" text-anchor="middle" fill="#e6edf3" font-family="system-ui,-apple-system,sans-serif" font-size="9.5" font-weight="700" letter-spacing="0.6">VERILOG</text>
+</svg>
