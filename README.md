@@ -14,34 +14,7 @@
 
 ## Technologies
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <strong>HDLs & Verification</strong><br/><br/>
-      <img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_verilog.svg" width="48" height="48" title="Verilog HDL" alt="Verilog HDL" />&nbsp;&nbsp;
-      <img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/master/icons/file_type_systemverilog.svg" width="48" height="48" title="SystemVerilog" alt="SystemVerilog" />
-    </td>
-    <td width="50%" valign="top">
-      <strong>Simulation & Synthesis</strong><br/><br/>
-      <img src="https://cdn.simpleicons.org/siemens/009999" width="52" height="48" title="Siemens QuestaSim" alt="Siemens QuestaSim" />&nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/intel/0071C5" width="52" height="48" title="Intel Quartus Prime" alt="Intel Quartus Prime" />&nbsp;&nbsp;
-      <img src="https://img.shields.io/badge/Synopsys_Design_Compiler-5A2A82?style=for-the-badge&logoColor=white" height="32" alt="Synopsys Design Compiler" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Lint, Circuit & Cloud EDA</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Synopsys_SpyGlass-5A2A82?style=for-the-badge&logoColor=white" height="32" alt="Synopsys SpyGlass" />&nbsp;
-      <img src="https://img.shields.io/badge/Cadence_Virtuoso-E31837?style=for-the-badge&logoColor=white" height="32" alt="Cadence Virtuoso" />&nbsp;
-      <img src="https://img.shields.io/badge/EDA_Playground-2C3E50?style=for-the-badge&logoColor=white" height="32" alt="EDA Playground" />
-    </td>
-    <td width="50%" valign="top">
-      <strong>Environment & Diagramming</strong><br/><br/>
-      <img src="https://skillicons.dev/icons?i=linux,bash,git,github&theme=dark" height="48" alt="Linux, Bash, Git, GitHub" />&nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" width="48" height="48" title="draw.io" alt="draw.io" />
-    </td>
-  </tr>
-</table>
+<table width="100%"> <tr> <td width="50%" valign="top"> <strong>HDLs & Verification</strong><br/><br/> <img src="./icons/verilog.svg" width="80" height="80" title="Verilog HDL" alt="Verilog HDL" />&nbsp;&nbsp; <img src="./icons/systemverilog.svg" width="80" height="80" title="SystemVerilog" alt="SystemVerilog" /> </td> <td width="50%" valign="top"> <strong>Simulation & Synthesis</strong><br/><br/> <img src="./icons/questasim.svg" width="80" height="80" title="QuestaSim" alt="QuestaSim" />&nbsp;&nbsp; <img src="./icons/quartus.svg" width="80" height="80" title="Quartus Prime" alt="Quartus Prime" />&nbsp;&nbsp; <img src="./icons/designcompiler.svg" width="80" height="80" title="Synopsys Design Compiler" alt="Design Compiler" /> </td> </tr> <tr> <td width="50%" valign="top"> <strong>Lint, Circuit & Cloud EDA</strong><br/><br/> <img src="./icons/spyglass.svg" width="80" height="80" title="Synopsys SpyGlass" alt="SpyGlass" />&nbsp;&nbsp; <img src="./icons/virtuoso.svg" width="80" height="80" title="Cadence Virtuoso" alt="Virtuoso" />&nbsp;&nbsp; <img src="./icons/edaplayground.svg" width="80" height="80" title="EDA Playground" alt="EDA Playground" /> </td> <td width="50%" valign="top"> <strong>Environment & Diagramming</strong><br/><br/> <img src="https://skillicons.dev/icons?i=linux,bash,git,github&theme=dark" height="80" alt="Linux, Bash, Git, GitHub" />&nbsp;&nbsp; <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" width="80" height="80" title="draw.io" alt="draw.io" /> </td> </tr> </table> <img src="./divider.svg" width="100%" height="3" />
 <img src="./divider.svg" width="100%" height="3" />
 
 ## GitHub Stats & Language Breakdown
