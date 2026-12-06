@@ -53,7 +53,7 @@
 </p>
 
 <p align="left">
-  <img src="https://api-kappa-khaki-28.vercel.app?user=tapan-04&theme=dark&background=0d1117&border=30363d&border_radius=10&stroke=21262d&ring=2dd4bf&fire=38bdf8&currStreakNum=38bdf8&sideNums=2dd4bf&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e" alt="Tapan's GitHub Streak" />
+  <img src="https://api-kappa-khaki-28.vercel.app?user=tapan-04&theme=dark&background=0d1117&border=30363d&border_radius=10&stroke=21262d&ring=2dd4bf&fire=38bdf8&currStreakNum=38bdf8&sideNums=2dd4bf&currStreakLabel=e6edf3&sideLabels=e6edf3&dates=8b949e&v=2" alt="Tapan's GitHub Streak" />
 </p>
 
 <img src="./divider.svg" width="100%" height="3" />
@@ -62,6 +62,6 @@
 
 <p align="left">
   <a href="https://github.com/tapan-04">
-    <img src="https://github-readme-activity-graph-ecru-eta.vercel.app/graph?username=tapan-04&bg_color=0d1117&color=e6edf3&line=2dd4bf&point=38bdf8&area=true&area_color=0ea5e9&hide_border=false&radius=10" width="100%" alt="Activity Graph" />
+    <img src="https://github-readme-activity-graph-ecru-eta.vercel.app/graph?username=tapan-04&bg_color=0d1117&color=e6edf3&line=2dd4bf&point=38bdf8&area=true&area_color=0ea5e9&hide_border=false&radius=10&v=2" width="100%" alt="Activity Graph" />
   </a>
 </p>
